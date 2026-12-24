@@ -7,8 +7,9 @@ let shuttingDown = false;
 
 async function start() {
   await pool.query('SELECT 1');
-  server = app.listen(env.port, () => {
-    console.log(`EXPIM server listening on port ${env.port} (${env.nodeEnv})`);
+  // Nginx is the public entry point; Node must not bind to a public interface.
+  server = app.listen(env.port, '127.0.0.1', () => {
+    console.log(`EXPIM server listening on 127.0.0.1:${env.port} (${env.nodeEnv})`);
   });
 }
 
