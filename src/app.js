@@ -35,7 +35,7 @@ app.use(express.json({ limit: '32kb' }));
 app.use('/api', rateLimit({
   windowMs: 60_000,
   limit: 120,
-  standardHeaders: 'draft-7',
+  standardHeaders: 'draft-8',
   legacyHeaders: false,
   message: { success: false, error: 'Слишком много запросов. Попробуйте позже.' }
 }));

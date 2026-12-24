@@ -15,7 +15,7 @@
 
 ## Технологии
 
-- Node.js 20+ / Express 5
+- Node.js 22+ / Express 5
 - PostgreSQL
 - HTML5, CSS3, Vanilla JavaScript
 - Chart.js 4
@@ -56,7 +56,7 @@
 
 ## Локальный запуск
 
-Требования: Node.js 20+ и доступный PostgreSQL.
+Требования: Node.js 22+ и доступный PostgreSQL.
 
 1. Установить зависимости: `npm install`.
 2. Создать локальную конфигурацию: `cp .env.example .env`.
@@ -88,7 +88,7 @@
 
 ## Деплой на VPS
 
-1. Установить Node.js 20+ и PostgreSQL.
+1. Установить Node.js 22+ и PostgreSQL.
 2. Создать отдельного системного пользователя и базу данных для приложения.
 3. Разместить код, выполнить `npm install` и настроить файл окружения вне репозитория (например, `/etc/expim/expim.env`).
 4. Выполнить миграции и seed, затем настроить systemd по примеру `deploy/expim.service.example`.
